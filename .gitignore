@@ -19,3 +19,9 @@ Thumbs.db
 # ログ・一時ファイル
 *.log
 *.tmp
+
+wordsim353/
+SST-2/
+spacy_prac/
+gensim_prac/
+howtoactivatevenv.txt
